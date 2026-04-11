@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+body {
+    text-align: center;
+    margin: auto;
+}
+
+nav {
+    padding: 1em;
+    background-color: rgb(43, 77, 121);
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    padding: 1em;
+}
+
+nav a.current {
+    background-color: rgb(62, 110, 173);
+}
+
+main {
+    line-height: 2;
+}
+
+header {
+    background-color: #e0e2ee;
+    border-bottom: 2px solid lightgray;
+}
+
+#indexContainer {
+    border: 1px solid lightgray;
+    width: fit-content;
+    margin: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    background-color: white;
+}
+
+#indexButtons {
+    display: flex;
+    justify-content: center;
+    gap: 1em;
+    padding: 0 2em 2em 2em;
+}
+
+.listPage {
+    background-color: rgb(230, 217, 102);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.addPage {
+    background-color: rgb(94, 206, 94);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.index main a {
+    text-decoration: none;
+    padding: 1.5em;
+    border-radius: 10px;
+    color: black;
+}
+
+.index {
+    background-color: darkgray;
+}
+
+.container {
+    margin: auto;
+    text-align: start;
+    width: fit-content;
+    max-width: 40%;
+}
+
+.quote {
+    border: 1px solid lightgray;
+    padding: 2em;
+    width: 45em;
+    margin: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    background-color: white;
+}
+
+.quoteText {
+    font-size: large;
+}
+
+.qExtra {
+    display: flex;
+    justify-content: space-between;
+}
+
+.longInput {
+    width: 30em;
+    height: 6em;
+    padding: 0.5em;
+}
+
+/* footer spacing section */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+    margin-top: 2em;
+}
+
+footer {
+    padding: 1.5em;
+    font-size: .8em;
+    color: rgb(100, 100, 100);
+    background-color: #e0e2ee;
+    border-top: 2px solid lightgray;
+}

@@ -1,36 +1,32 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>New Author</title>
-</head>
+<%- include("partials/head.ejs") %>
 
 <body>
+    <%- include("partials/header.ejs") %>
 
-    <h1>Adding a new Author</h1>
+    <%- include("partials/nav.ejs") %>
+<main>
+    <h2>Adding a new Author</h2>
 
-
+<div class="container">
     <form method="POST" action="/author/new">
         First Name:
-        <input type="text" name="fName"><br>
+        <input type="text" name="fName" required><br>
         Last Name:
-        <input type="text" name="lName"><br>
+        <input type="text" name="lName" required><br>
         Date of Birth:
-        <input type="date" name="birthDate"><br>
+        <input type="date" name="birthDate" required><br>
         Date of Death:
-        <input type="date" name="deathDate"><br>
+        <input type="date" name="deathDate" required><br>
         Sex:
         <input type="radio" name="sex" value="M" required><label for="M">Male</label><input type="radio" name="sex" value="F" required><label for="F">Female</label><br>
         Profession:
-        <input type="text" name="profession"><br>
+        <input type="text" name="profession" required><br>
         Country:
-        <input type="text" name="country"><br>
+        <input type="text" name="country" required><br>
         Portrait URL:
-        <input type="text" name="portrait"><br>
-        Biography:
-        <input type="text" name="biography"><br>
+        <input type="text" name="portrait" required><br>
+        Biography: <br>
+        <textarea name="biography" class="longInput" required></textarea> <br>
         
         <button>Add Author</button>
     </form>
@@ -38,8 +34,9 @@
     <% if (typeof message != "undefined"){ %>
   		 <h3><%=message%></h3>
     <% } %>
-
-
+    </div>
+</main>
+    <%- include("partials/footer.ejs") %>
 </body>
 
 </html>

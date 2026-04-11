@@ -1,17 +1,14 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Author List</title>
-</head>
+<%- include("partials/head.ejs") %>
 
 <body>
+    <%- include("partials/header.ejs") %>
 
-    <h1> Update/Delete Authors </h1>
+    <%- include("partials/nav.ejs") %>
+<main>
+    <h2> Update/Delete Authors </h2>
 
-
+<div class="container">
+    
     <% for (i=0; i < authors.length; i++) { %>
 
 
@@ -26,7 +23,9 @@
 
 
     <% } %>
-    
+</div>
+</main>
+    <%- include("partials/footer.ejs") %>
 </body>
 
 </html>

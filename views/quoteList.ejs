@@ -1,31 +1,31 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Quote List</title>
-</head>
+<%- include("partials/head.ejs") %>
 
 <body>
+    <%- include("partials/header.ejs") %>
 
-    <h1> Update/Delete Quotes </h1>
-
+    <%- include("partials/nav.ejs") %>
+<main>
+    <h2> Update/Delete Quotes </h2>
+<div class="container">
     <% for (i of quotes) { %>
         <div class="quote">
             <a href="/quote/edit?quoteId=<%=i.quoteId%>">UPDATE</a>
             <a href="/quote/delete?quoteId=<%=i.quoteId%>">DELETE</a>
-
-            <%= i.quote %> <br>
+            <br>
+            <span class="quoteText">"<%= i.quote %>"</span>  <br>
              -<em><%= i.firstName %> <%= i.lastName %></em><br>
-            Category: <%= i.category %><br>
-            Likes: <%= i.likes %><br>
+            <div class="qExtra">
+                <span class="category">Category: <%= i.category %></span>
+                <span class="likes">Likes: <%= i.likes %></span>
+            </div>
         </div>
                 
         <br>
 
     <% } %>
-    
+    </div>
+</main>
+    <%- include("partials/footer.ejs") %>
 </body>
 
 </html>

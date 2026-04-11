@@ -1,16 +1,12 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Edit Author</title>
-</head>
+<%- include("partials/head.ejs") %>
 
 <body>
+    <%- include("partials/header.ejs") %>
 
-    <h1>Updating Author Data</h1>
-
+    <%- include("partials/nav.ejs") %>
+<main>
+    <h2>Updating Author Data</h2>
+<div class="container">
     <form method="POST" action="/author/edit">
 
         <input type="hidden" name="authorId" value="<%=authorInfo[0].authorId%>">
@@ -54,15 +50,17 @@
         <input type="text" name="country" value="<%=authorInfo[0].country%>"><br>
         Portrait URL:
         <input type="text" name="portrait" value="<%=authorInfo[0].portrait%>"><br>
-        Biography:
-        <input type="text" name="biography" value="<%=authorInfo[0].biography%>"><br>
+        Biography: <br>
+        <textarea name="biography" class="longInput" required><%=authorInfo[0].biography%></textarea> <br>
+        
       
         <button>Update Author</button>
 
 
     </form> 
-
-
+</div>
+</main>
+    <%- include("partials/footer.ejs") %>
 </body>
 
 </html>

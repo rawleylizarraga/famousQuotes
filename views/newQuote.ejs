@@ -1,20 +1,17 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>New Quote</title>
-</head>
+<%- include("partials/head.ejs") %>
 
 <body>
+    <%- include("partials/header.ejs") %>
 
-    <h1>Adding a new Quote</h1>
+    <%- include("partials/nav.ejs") %>
+<main>
+    <h2>Adding a new Quote</h2>
 
-
+<div class="container">
     <form method="POST" action="/quote/new">
-        Quote:
-        <input type="text" name="quote" required><br>
+        Quote: <br>
+        <!-- <input type="text" name="quote" class="longInput" required><br> -->
+        <textarea name="quote" class="longInput" required></textarea> <br>
         Author:
         <select name="authorId">
             <% for (let author of authors) { %>
@@ -40,8 +37,9 @@
     <% if (typeof message != "undefined"){ %>
   		 <h3><%=message%></h3>
     <% } %>
-
-
+    </div>
+</main>
+    <%- include("partials/footer.ejs") %>
 </body>
 
 </html>

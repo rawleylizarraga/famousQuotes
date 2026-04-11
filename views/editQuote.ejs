@@ -1,22 +1,18 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Edit Quote</title>
-</head>
+<%- include("partials/head.ejs") %>
 
 <body>
+    <%- include("partials/header.ejs") %>
 
-    <h1>Updating Quote Data</h1>
-
+    <%- include("partials/nav.ejs") %>
+<main>
+    <h2>Updating Quote Data</h2>
+<div class="container">
     <form method="POST" action="/quote/edit">
 
         <input type="hidden" name="quoteId" value="<%=quoteInfo[0].quoteId%>">
 
-        Quote:
-        <input type="text" name="quote" value="<%=quoteInfo[0].quote%>"><br>
+        Quote: <br>
+        <textarea name="quote" class="longInput" required><%=quoteInfo[0].quote%></textarea> <br>
 
         Author:
         <select name="authorId">
@@ -41,8 +37,9 @@
         <button>Update Quote</button>
 
     </form> 
-
-
+</div>
+</main>
+    <%- include("partials/footer.ejs") %>
 </body>
 
 </html>
